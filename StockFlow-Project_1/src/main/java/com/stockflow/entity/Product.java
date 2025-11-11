@@ -1,8 +1,10 @@
 package com.stockflow.entity;
 
 import jakarta.persistence.*;
-import java.math.BigDecimal;
+import lombok.Data;
 
+import java.math.BigDecimal;
+@Data
 @Entity
 public class Product {
     @Id
@@ -16,14 +18,5 @@ public class Product {
     @JoinColumn(name = "supplier_id")
     private Supplier supplier;
 
-    public Long getId() { return id; }
-    public void setId(Long id) { this.id = id; }
-    public String getName() { return name; }
-    public void setName(String name) { this.name = name; }
-    public String getSku() { return sku; }
-    public void setSku(String sku) { this.sku = sku; }
-    public BigDecimal getPrice() { return price; }
-    public void setPrice(BigDecimal price) { this.price = price; }
-    public Supplier getSupplier() { return supplier; }
-    public void setSupplier(Supplier supplier) { this.supplier = supplier; }
+   
 }
